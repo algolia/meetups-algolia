@@ -1,0 +1,12 @@
+# Redirections vers les différents sous-sites
+[[redirects]]
+from = "/calendar/*"
+to = "https://meetups-calendar.netlify.app/:splat"
+status = 301
+force = true
+
+# Terry Pratchett homage
+[[headers]]
+for = "/*"
+[headers.values]
+X-Clacks-Overhead = "GNU Terry Pratchett"
