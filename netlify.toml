@@ -1,3 +1,7 @@
+# Build configuration
+[build]
+publish = "dist"
+
 # Redirections vers les différents sous-sites
 [[redirects]]
 from = "/calendar/*"

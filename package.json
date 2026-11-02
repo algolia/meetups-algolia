@@ -1,0 +1,27 @@
+{
+  "name": "meetups-algolia",
+  "private": true,
+  "version": "0.0.1",
+  "author": "algolia",
+  "description": "Redirect hub for Algolia meetups public sites",
+  "repository": "algolia/meetups-algolia",
+  "homepage": "https://github.com/algolia/meetups-algolia",
+  "type": "module",
+  "sideEffects": false,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "packageManager": "yarn@4.10.3",
+  "scripts": {
+    "build": "node ./scripts/build.js",
+    "serve": "node ./scripts/serve.js"
+  },
+  "devDependencies": {
+    "firost": "5.9.1",
+    "golgoth": "4.0.0",
+    "lightningcss": "1.30.2",
+    "live-server": "1.2.1",
+    "tailwindcss": "4.1.17"
+  }
+}

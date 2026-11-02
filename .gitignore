@@ -9,6 +9,13 @@ Thumbs.db
 *.swo
 *~
 
+# Dependencies
+node_modules/
+.yarn/install-state.gz
+
+# Build output
+dist/
+
 # Netlify
 .netlify
 
